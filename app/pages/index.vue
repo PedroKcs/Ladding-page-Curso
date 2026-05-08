@@ -3,6 +3,8 @@
     <HeroSection />
     <MethodComponentizationSection />
     <VibeCodingSection />
+    <ExtremeComponentizationSection />
+    <PossibilitiesSection />
   </div>
 </template>
 
@@ -10,4 +12,6 @@
 import HeroSection from '~/components/sections/HeroSection.vue'
 import MethodComponentizationSection from '~/components/sections/MethodComponentizationSection.vue'
 import VibeCodingSection from '~/components/sections/VibeCodingSection.vue'
+import ExtremeComponentizationSection from '~/components/sections/ExtremeComponentizationSection.vue'
+import PossibilitiesSection from '~/components/sections/PossibilitiesSection.vue'
 </script>

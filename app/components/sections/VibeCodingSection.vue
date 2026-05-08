@@ -1,5 +1,5 @@
 <template>
-  <section class="min-h-screen bg-secondary-500 flex items-center justify-center px-4 py-20" ref="sectionRef">
+  <section class="min-h-screen bg-secondary-500 flex items-center justify-center px-4 py-20 border-t border-primary-500/20" ref="sectionRef">
     <div class="max-w-6xl w-full">
       <!-- Header -->
       <div class="text-center mb-16">

@@ -2,18 +2,18 @@
   <section class="min-h-screen bg-secondary-500 flex items-center justify-center px-4 py-20 border-t border-primary-500/20" ref="sectionRef">
     <div class="max-w-4xl w-full">
       <!-- Header -->
-      <div class="text-center mb-16">
+      <div class="text-center mb-8 md:mb-16">
         <div class="mb-6 flex justify-center" :class="{ 'animate-slideInDown': isVisible }" style="animation-delay: 0.15s">
           <div class="inline-block px-4 py-2 rounded-full border border-primary-400/50 bg-primary-500/10 backdrop-blur-sm">
-            <span class="text-sm font-semibold text-primary-300">Dúvidas Frequentes</span>
+            <span class="text-xs md:text-sm font-semibold text-primary-300">Dúvidas Frequentes</span>
           </div>
         </div>
 
-        <h2 class="text-4xl md:text-6xl font-bold text-white mb-4" :class="{ 'animate-slideInDown': isVisible }" style="animation-delay: 0.3s">
+        <h2 class="text-3xl md:text-6xl font-bold text-white mb-4" :class="{ 'animate-slideInDown': isVisible }" style="animation-delay: 0.3s">
           Perguntas <span class="bg-gradient-to-r from-primary-400 to-primary-300 bg-clip-text text-transparent">Frequentes</span>
         </h2>
 
-        <p class="text-lg md:text-xl text-gray-100 max-w-2xl mx-auto" :class="{ 'animate-slideInUp': isVisible }" style="animation-delay: 0.45s">
+        <p class="text-base md:text-xl text-gray-100 max-w-2xl mx-auto" :class="{ 'animate-slideInUp': isVisible }" style="animation-delay: 0.45s">
           Encontre respostas para as principais dúvidas sobre o curso
         </p>
       </div>
@@ -26,10 +26,10 @@
       </div>
 
       <!-- Contact section -->
-      <div class="mt-16 bg-gradient-to-r from-primary-500/10 to-primary-600/10 border border-primary-500/30 rounded-xl p-8 text-center" :class="{ 'animate-slideInUp': isVisible }" style="animation-delay: 1.2s">
-        <h3 class="text-white font-bold text-lg mb-2">Ainda tem dúvidas?</h3>
-        <p class="text-gray-300 mb-4">Entre em contato conosco através do email ou redes sociais</p>
-        <a href="mailto:contato@metodocomponentizacao.com" class="inline-block text-primary-400 hover:text-primary-300 font-semibold transition-colors">
+      <div class="mt-8 md:mt-16 bg-gradient-to-r from-primary-500/10 to-primary-600/10 border border-primary-500/30 rounded-xl p-4 md:p-8 text-center" :class="{ 'animate-slideInUp': isVisible }" style="animation-delay: 1.2s">
+        <h3 class="text-white font-bold text-base md:text-lg mb-2">Ainda tem dúvidas?</h3>
+        <p class="text-gray-300 text-sm md:text-base mb-4">Entre em contato conosco através do email ou redes sociais</p>
+        <a href="mailto:contato@metodocomponentizacao.com" class="inline-block text-primary-400 hover:text-primary-300 font-semibold transition-colors text-sm md:text-base">
           contato@metodocomponentizacao.com
         </a>
       </div>

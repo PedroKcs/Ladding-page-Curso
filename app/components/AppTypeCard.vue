@@ -1,22 +1,22 @@
 <template>
-  <div class="bg-gradient-to-br from-secondary-600/60 to-secondary-700/60 border border-primary-500/30 rounded-xl p-6 hover:border-primary-400/50 hover:shadow-xl hover:scale-105 transition-all duration-300 cursor-pointer">
+  <div class="bg-gradient-to-br from-secondary-600/60 to-secondary-700/60 border border-primary-500/30 rounded-xl p-4 md:p-6 hover:border-primary-400/50 hover:shadow-xl hover:scale-105 transition-all duration-300 cursor-pointer">
     <!-- Icon -->
-    <div class="w-14 h-14 rounded-lg bg-primary-500/20 flex items-center justify-center mb-4 shadow-lg shadow-primary-500/20">
+    <div class="w-12 h-12 md:w-14 md:h-14 rounded-lg bg-primary-500/20 flex items-center justify-center mb-3 md:mb-4 shadow-lg shadow-primary-500/20">
       <component :is="iconComponent" />
     </div>
 
     <!-- Title -->
-    <h3 class="text-xl font-bold text-white mb-3">{{ title }}</h3>
+    <h3 class="text-lg md:text-xl font-bold text-white mb-2 md:mb-3">{{ title }}</h3>
 
     <!-- Description -->
-    <p class="text-gray-300 text-sm leading-relaxed mb-4">{{ description }}</p>
+    <p class="text-gray-300 text-xs md:text-sm leading-relaxed mb-3 md:mb-4">{{ description }}</p>
 
     <!-- Tags -->
     <div v-if="tags && tags.length > 0" class="flex flex-wrap gap-2">
       <span 
         v-for="tag in tags" 
         :key="tag"
-        class="px-3 py-1 text-xs font-semibold rounded-full bg-primary-500/20 text-primary-300 border border-primary-500/30"
+        class="px-2 md:px-3 py-1 text-xs font-semibold rounded-full bg-primary-500/20 text-primary-300 border border-primary-500/30"
       >
         {{ tag }}
       </span>

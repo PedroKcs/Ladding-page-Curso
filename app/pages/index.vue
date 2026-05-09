@@ -6,6 +6,7 @@
     <ExtremeComponentizationSection />
     <PossibilitiesSection />
     <CourseContentSection />
+    <TestimonialsSection />
   </div>
 </template>
 
@@ -16,4 +17,5 @@ import VibeCodingSection from '~/components/sections/VibeCodingSection.vue'
 import ExtremeComponentizationSection from '~/components/sections/ExtremeComponentizationSection.vue'
 import PossibilitiesSection from '~/components/sections/PossibilitiesSection.vue'
 import CourseContentSection from '~/components/sections/CourseContentSection.vue'
+import TestimonialsSection from '~/components/sections/TestimonialsSection.vue'
 </script>

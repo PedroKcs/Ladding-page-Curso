@@ -1,9 +1,9 @@
 <template>
   <div class="bg-gradient-to-br from-secondary-600/60 to-secondary-700/60 border border-primary-500/30 rounded-xl p-6 hover:border-primary-400/50 hover:shadow-xl hover:scale-105 transition-all duration-300">
-    <!-- Quote mark -->
-    <div class="mb-4">
-      <svg class="w-8 h-8 text-primary-400/40" fill="currentColor" viewBox="0 0 24 24">
-        <path d="M3 21c3 0 7-1 7-8V5c0-1.25-4.716-5-7-5-1.002 0-2 .75-2 1.972V11c0 1.25.75 4 4 4 1 0 1 0 1 1v1c-1 0-4 0-4-4s.75-6.972 2-6.972c3 0 4 2.5 4 6.5s-1 5-4 5c-1 0-1 .008-1 1.031V20c0 1 0 1 1 1z" />
+    <!-- User icon -->
+    <div class="mb-6">
+      <svg class="w-8 h-8 text-primary-400" style="filter: drop-shadow(0 0 15px rgba(159, 103, 239, 0.8))" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
       </svg>
     </div>
 

@@ -10,7 +10,7 @@
         </div>
 
         <h2 class="text-4xl md:text-6xl font-bold text-white mb-4" :class="{ 'animate-slideInDown': isVisible }" style="animation-delay: 0.3s">
-          O que você pode <span class="bg-gradient-to-r from-primary-400 to-primary-300 bg-clip-text text-transparent">criar</span>
+          Crie qualquer tipo de <span class="bg-gradient-to-r from-primary-400 to-primary-300 bg-clip-text text-transparent">Aplicativo</span>
         </h2>
 
         <p class="text-lg md:text-xl text-gray-100 max-w-2xl mx-auto" :class="{ 'animate-slideInUp': isVisible }" style="animation-delay: 0.45s">

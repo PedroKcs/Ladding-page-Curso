@@ -7,6 +7,8 @@
     <PossibilitiesSection />
     <CourseContentSection />
     <TestimonialsSection />
+    <CheckoutSection />
+    <FAQSection />
   </div>
 </template>
 
@@ -18,4 +20,6 @@ import ExtremeComponentizationSection from '~/components/sections/ExtremeCompone
 import PossibilitiesSection from '~/components/sections/PossibilitiesSection.vue'
 import CourseContentSection from '~/components/sections/CourseContentSection.vue'
 import TestimonialsSection from '~/components/sections/TestimonialsSection.vue'
+import CheckoutSection from '~/components/sections/CheckoutSection.vue'
+import FAQSection from '~/components/sections/FAQSection.vue'
 </script>

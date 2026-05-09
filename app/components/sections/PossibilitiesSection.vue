@@ -22,73 +22,82 @@
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         <div :class="{ 'animate-slideInUp': isVisible }" style="animation-delay: 0.6s">
           <AppTypeCard 
-            icon="📊"
+            icon="management"
             title="Aplicativos de Gestão"
-            description="Sistemas ERP, CRM, dashboards administrativos e ferramentas de gerenciamento empresarial"
+            description="Sistemas completos para gerenciar negócios, com dashboards, relatórios e controle de usuários"
+            :tags="['CRM', 'ERP', 'Estoque', 'Financeiro']"
           />
         </div>
 
         <div :class="{ 'animate-slideInUp': isVisible }" style="animation-delay: 0.7s">
           <AppTypeCard 
-            icon="🚚"
+            icon="delivery"
             title="Apps de Delivery"
             description="Plataformas de entrega, marketplaces de comida, logística e rastreamento em tempo real"
+            :tags="['Pedidos', 'Rastreio', 'Pagamentos', 'Notificações']"
           />
         </div>
 
         <div :class="{ 'animate-slideInUp': isVisible }" style="animation-delay: 0.8s">
           <AppTypeCard 
-            icon="🏥"
+            icon="health"
             title="Apps de Saúde"
             description="Telemedicina, agendamento de consultas, prontuários eletrônicos e gestão hospitalar"
+            :tags="['Telemedicina', 'Agendamento', 'Prontuário', 'Receitas']"
           />
         </div>
 
         <div :class="{ 'animate-slideInUp': isVisible }" style="animation-delay: 0.9s">
           <AppTypeCard 
-            icon="💬"
+            icon="social"
             title="Redes Sociais"
             description="Plataformas de interação social, fóruns, comunidades e aplicativos de mensagens"
+            :tags="['Feed', 'Chat', 'Notificações', 'Perfis']"
           />
         </div>
 
         <div :class="{ 'animate-slideInUp': isVisible }" style="animation-delay: 1.0s">
           <AppTypeCard 
-            icon="🔐"
+            icon="membership"
             title="Áreas de Membros"
             description="Plataformas de cursos online, conteúdo exclusivo, assinaturas e comunidades privadas"
+            :tags="['Cursos', 'Assinaturas', 'Conteúdo', 'Certificados']"
           />
         </div>
 
         <div :class="{ 'animate-slideInUp': isVisible }" style="animation-delay: 1.1s">
           <AppTypeCard 
-            icon="🎨"
+            icon="landing"
             title="Landing Pages"
             description="Páginas de vendas, captura de leads, portfólios e sites institucionais de alta conversão"
+            :tags="['Vendas', 'Leads', 'SEO', 'Analytics']"
           />
         </div>
 
         <div :class="{ 'animate-slideInUp': isVisible }" style="animation-delay: 1.2s">
           <AppTypeCard 
-            icon="🛒"
+            icon="ecommerce"
             title="E-commerce"
             description="Lojas virtuais completas, marketplaces, sistemas de pagamento e gestão de estoque"
+            :tags="['Carrinho', 'Checkout', 'Pagamentos', 'Produtos']"
           />
         </div>
 
         <div :class="{ 'animate-slideInUp': isVisible }" style="animation-delay: 1.3s">
           <AppTypeCard 
-            icon="📱"
+            icon="saas"
             title="SaaS"
             description="Software como serviço, ferramentas B2B, automações e plataformas multi-tenant"
+            :tags="['Multi-tenant', 'API', 'Webhooks', 'Integrações']"
           />
         </div>
 
         <div :class="{ 'animate-slideInUp': isVisible }" style="animation-delay: 1.4s">
           <AppTypeCard 
-            icon="🎓"
+            icon="education"
             title="Plataformas de Ensino"
             description="LMS, cursos online, avaliações, certificados e gestão de alunos"
+            :tags="['LMS', 'Aulas', 'Avaliações', 'Progresso']"
           />
         </div>
       </div>

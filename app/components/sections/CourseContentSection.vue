@@ -98,6 +98,7 @@
             moduleNumber="4"
             title="Backend e Assinaturas"
             description="Domine Supabase e integração com Stripe"
+            status="coming-soon"
             :modules="[
               {
                 title: '4.1 - Supabase Auth',
@@ -126,6 +127,7 @@
             moduleNumber="5"
             title="Publicação e Manutenção"
             description="Coloque sua aplicação em produção"
+            status="coming-soon"
             :modules="[
               {
                 title: '5.1 - Vercel',
@@ -142,6 +144,7 @@
             moduleNumber="6"
             title="Projeto Final - SaaS Completo"
             description="Crie um SaaS do zero ao fim"
+            status="coming-soon"
             :modules="[
               {
                 title: '6.1 - SaaS Completo',

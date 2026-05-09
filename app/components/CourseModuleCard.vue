@@ -3,6 +3,8 @@
     <button
       @click="isExpanded = !isExpanded"
       class="w-full bg-gradient-to-r from-secondary-600/60 to-secondary-700/60 border border-primary-500/30 rounded-xl p-6 hover:border-primary-400/50 hover:shadow-xl transition-all duration-300 text-left group"
+      :disabled="status === 'coming-soon'"
+      :class="{ 'opacity-75 cursor-not-allowed': status === 'coming-soon' }"
     >
       <div class="flex items-center justify-between">
         <div class="flex items-center gap-4 flex-1">
@@ -13,7 +15,28 @@
 
           <!-- Title and description -->
           <div class="flex-1">
-            <h3 class="text-xl font-bold text-white mb-1">{{ title }}</h3>
+            <div class="flex items-center gap-3 mb-1">
+              <h3 class="text-xl font-bold text-white">{{ title }}</h3>
+              <!-- Status badge -->
+              <div
+                v-if="status === 'released'"
+                class="px-3 py-1 rounded-full bg-success-500/20 border border-success-500/50 flex items-center gap-1"
+              >
+                <svg class="w-4 h-4 text-success-500" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                </svg>
+                <span class="text-xs font-semibold text-success-500">Liberado</span>
+              </div>
+              <div
+                v-else-if="status === 'coming-soon'"
+                class="px-3 py-1 rounded-full bg-warning-500/20 border border-warning-500/50 flex items-center gap-1"
+              >
+                <svg class="w-4 h-4 text-warning-500 animate-pulse" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-11a1 1 0 10-2 0v3.5a1 1 0 002 0V7z" />
+                </svg>
+                <span class="text-xs font-semibold text-warning-500">Em Gravação</span>
+              </div>
+            </div>
             <p class="text-gray-300 text-sm">{{ description }}</p>
           </div>
         </div>
@@ -21,7 +44,7 @@
         <!-- Expand icon -->
         <div
           class="w-10 h-10 rounded-lg bg-primary-500/20 flex items-center justify-center flex-shrink-0 transition-transform duration-300"
-          :class="{ 'rotate-180': isExpanded }"
+          :class="{ 'rotate-180': isExpanded, 'opacity-50': status === 'coming-soon' }"
         >
           <svg class="w-6 h-6 text-primary-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
@@ -39,7 +62,7 @@
       leave-from-class="opacity-100 max-h-96"
       leave-to-class="opacity-0 max-h-0"
     >
-      <div v-if="isExpanded" class="overflow-hidden">
+      <div v-if="isExpanded && status === 'released'" class="overflow-hidden">
         <div class="bg-secondary-600/40 border border-t-0 border-primary-500/20 rounded-b-xl p-6 space-y-4">
           <!-- Modules list -->
           <div v-if="modules && modules.length > 0" class="space-y-3">
@@ -94,6 +117,11 @@ defineProps({
     type: String,
     required: false,
     default: '',
+  },
+  status: {
+    type: String as () => 'released' | 'coming-soon',
+    required: false,
+    default: 'released',
   },
 })
 
